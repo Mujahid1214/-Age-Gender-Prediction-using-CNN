@@ -26,7 +26,7 @@ Place the images in a `UTKFace/` folder. The dataset is not included in this rep
 
 ## 🚀 Quick Start
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Mujahid1214/-Age-Gender-Prediction-using-CNN
 cd <repo-folder>
 python -m venv venv
 venv\Scripts\activate        # macOS/Linux: source venv/bin/activate
